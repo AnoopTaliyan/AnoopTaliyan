@@ -29,8 +29,6 @@ Machine learning for brain signals · EEG · Brain-inspired AI</p>
 | **Ketamine Response Prediction** | Baseline brain markers that predict who responds to ketamine | 🔒 In progress |
 | **Emotion Brain Model** | Emotions from region-based groups of simulated neurons with Hebbian memory | 🔒 In progress |
 | [**ShivQ**](https://github.com/AnoopTaliyan/ShivQ-AI) | My Hinglish AI companion: chat, hands-free voice calls, roast mode and a shared feed | 🟢 [Live demo](https://anooptaliyan-shivq.hf.space) |
-| **Brain Tumour MRI Classification** | Hybrid CNN / ResNet-50 + GNN with a genetic-algorithm-optimised ensemble | Completed |
-| **Adaptive Secure QKD** | BB84, decoy-state and MDI-QKD simulation in Qiskit with adaptive attack detection | Completed |
 
 > 🔒 Research code will be released after publication.
 
