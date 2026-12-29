@@ -6,7 +6,6 @@ Machine learning for brain signals · EEG · Brain-inspired AI</p>
   <a href="https://anooptaliyan.github.io"><img src="https://img.shields.io/badge/Website-anooptaliyan.github.io-4ade80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/anoop-taliyan-32b3531a1/"><img src="https://img.shields.io/badge/LinkedIn-Anoop%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:anooptaliyan@gmail.com"><img src="https://img.shields.io/badge/Email-anooptaliyan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://wa.me/918077712232?text=Hi%20Anoop%2C%20I%20saw%20your%20GitHub%20profile."><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
 ---
@@ -27,7 +26,7 @@ Machine learning for brain signals · EEG · Brain-inspired AI</p>
 | **CATS-EEG (ADHD & Depression)** | How far EEG screening results on public datasets can be trusted, tested across several public datasets | 🔒 Paper submitted |
 | **EEG for Schizophrenia** | Deep learning models for schizophrenia vs healthy controls, tested across several recording sites | 🔒 Manuscript in preparation |
 | **Ketamine Response Prediction** | Baseline brain markers that predict who responds to ketamine | 🔒 In progress |
-| **Emotion Brain Model** | Emotions from region-based groups of simulated neurons with Hebbian memory | 🔒 In progress |
+| **Emotion Brain Model** | A brain-inspired model of emotions | 🔒 In progress |
 | [**ShivQ**](https://github.com/AnoopTaliyan/ShivQ-AI) | My Hinglish AI companion: chat, hands-free voice calls, roast mode and a shared feed | 🟢 [Live demo](https://anooptaliyan-shivq.hf.space) |
 
 > 🔒 Research code will be released after publication.
