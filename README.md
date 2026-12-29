@@ -14,7 +14,7 @@ Machine learning for brain signals · EEG · Brain-inspired AI</p>
 ### 🧠 About me
 
 - I'm an MTech (CSE) student working where **neuroscience meets machine learning**
-- My research uses **resting-state EEG** to screen for **depression** and **Alzheimer's disease**
+- My research uses **EEG** to study **depression**, **Alzheimer's disease**, **ADHD** and **schizophrenia**
 - I also build **brain-inspired AI** models and full-stack web apps
 - **Interests:** Neurology · EEG signalling · Pharmacology · Biotechnology · Cybersecurity
 - **Open to:** research collaborations, PhD opportunities in AI and computational neuroscience
@@ -23,7 +23,9 @@ Machine learning for brain signals · EEG · Brain-inspired AI</p>
 
 | Project | What it does | Status |
 |---|---|---|
-| **EEG for Depression & Alzheimer's** | Resting EEG + clinical scales to tell apart MDD, AD and healthy controls | 🔒 In progress · MTech minor project |
+| **EEG for Depression & Alzheimer's** | Resting EEG + clinical scales to tell apart MDD, AD and healthy controls. Public preprocessing toolkit: [biomedical-eeg-signal-pipeline](https://github.com/AnoopTaliyan/biomedical-eeg-signal-pipeline) | 🔒 Paper accepted, ICCCT 2027 |
+| **CATS-EEG (ADHD & Depression)** | How far EEG screening results on public datasets can be trusted, tested across several public datasets | 🔒 Paper submitted |
+| **EEG for Schizophrenia** | Deep learning models for schizophrenia vs healthy controls, tested across several recording sites | 🔒 Manuscript in preparation |
 | **Ketamine Response Prediction** | Baseline brain markers that predict who responds to ketamine | 🔒 In progress |
 | **Emotion Brain Model** | Emotions from region-based groups of simulated neurons with Hebbian memory | 🔒 In progress |
 | **ShivQ** | My own conversational AI assistant, fine-tuned from scratch | 🔒 In development |
